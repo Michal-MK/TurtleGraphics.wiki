@@ -19,11 +19,6 @@
 - ['y' integer pixel coordinate]
 - Teleports turtle to set coordinates
 
-`DrawTo(x, y);`
-- ['x' integer pixel coordinate]
-- ['y' integer pixel coordinate]
-- Teleports turtle to set coordinates and draws direct path to from previous location
-
 
 ***
 

@@ -24,6 +24,9 @@
 - ['y' integer pixel coordinate]
 - Teleports turtle to set coordinates and draws direct path to from previous location
 
+
+***
+
 > Drawing
 
 `PenUp();`
@@ -53,6 +56,9 @@
 `SetLineCapping(value);`
 - ['value' can be one of {`Flat`, `Round`, `Square`, `Triangle`}]
 - Sets the style of the line's start and end.
+
+
+***
 
 > Misc
 

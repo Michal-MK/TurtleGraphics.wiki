@@ -29,13 +29,13 @@ All of the functions are defined in `Turtle` class, simply create an instance of
 > Drawing
 
 `PenUp();`
-- Raises the pen, calls to `Forward(pixels)` will not draw.
+- Raises the pen, calls to `Forward(double pixels)` will not draw.
 
 `PenDown();`
-- Lowers the pen, calls to `Fowrard(pixels)` will start drawing.
+- Lowers the pen, calls to `Fowrard(double pixels)` will start drawing.
 
 `SetColor(string colorName);`
-- ['colorName' the name of the color as plain text or hexadecimal representation prefixed with `#`]
+- ['colorName' the name of the color or hexadecimal representation prefixed with `#`]
 - Sets the brush color to 'colorName'.
 
 `SetColor(byte r, byte g, byte b);`

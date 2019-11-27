@@ -29,13 +29,19 @@ Eg. `Turtle Speed = 5` -> Calculate 5 path segments -> Display them -> Repeat
 
 ## Buttons
 `Run (F5)`
+- Executes the code.
 
 `Run on fullsize canvas`
+- Hides the code input column and executes the code
 
 `Toggle Fullscreen`
+- Makes the application render in fullscreen|windowed mode
 
 `Save`
+- Saves the code to a file into `./Saves/` dir
 
 `Load`
+- Loads code from a file in `./Saves/` dir
 
 `Show/Hide Control Panel`
+- Toggles the visibility of all other buttons and controls, extends code input space

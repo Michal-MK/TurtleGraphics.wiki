@@ -51,7 +51,7 @@
 `SetBrushSize(size);`
 - ['size' integer size in pixels]
 - Sets the brush width to provided 'size'
-!- Setting this value to sizes larger than the monitor resolution will cover all controls, restarting the program is currently the only solution.
+- **Setting this value to sizes larger than the monitor resolution will cover all controls, restarting the program is currently the only solution.**
 
 `SetLineCapping(value);`
 - ['value' can be one of {`Flat`, `Round`, `Square`, `Triangle`}]
@@ -68,4 +68,4 @@
 `RestoreTurtlePosition(discard);`
 - ['discard' values `true` or `false`, wheter or not to keep the data in memory even after restoring, allows re-restore]
 - Restores turtle position and rotation from stored data in memory
-!- Calling this when no data exists will crash the application!
+- **Calling this when no data exists will crash the application!**

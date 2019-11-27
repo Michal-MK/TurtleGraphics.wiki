@@ -14,12 +14,12 @@
 - Rotates the turtle to set rotation from its origin rotation if the 'snap' parameter is true,
   otherwise works the same as `Rotate(angle);`
 
-`MoveTo(x,y);`
+`MoveTo(x, y);`
 - ['x' integer pixel coordinate]
 - ['y' integer pixel coordinate]
 - Teleports turtle to set coordinates
 
-`DrawTo(x,y);`
+`DrawTo(x, y);`
 - ['x' integer pixel coordinate]
 - ['y' integer pixel coordinate]
 - Teleports turtle to set coordinates and draws direct path to from previous location
@@ -36,11 +36,11 @@
 - ['colorName' the name of the color as plain text or hexadecimal representation prefixed with `#`]
 - Sets the brush color to 'colorName'
 
-`SetColor(r,g,b);`
+`SetColor(r, g, b);`
 - ['r','g','b' values from 0-255 representing how much of 'r'ed, 'g'reen, 'b'lue to use]
 - Sets the brush color to a color mixed from provided channel values
 
-`SetColor(a,r,g,b);`
+`SetColor(a, r, g, b);`
 - ['a' the value of alpha (transparency) channel 0-255, 0 means fully transparent, 255 means opaque]
 - ['r','g','b' values from 0-255 representing how much of 'r'ed, 'g'reen, 'b'lue to use]
 - Sets th brush color to a color mixed from provided channel values

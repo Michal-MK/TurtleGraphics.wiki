@@ -16,6 +16,7 @@
 - Turtle draws each segment slowly to see the motion, otherwise one operation is performed instantly
 
 > Slider input:
+
 `Animate Path Speed`
 - [1-50], DEFAULT=1
 - How many steps to render between finishing one segment

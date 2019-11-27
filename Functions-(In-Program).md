@@ -38,7 +38,7 @@
 
 `SetColor(r,g,b);`
 - ['r','g','b' values from 0-255 representing how much of 'r'ed, 'g'reen, 'b'lue to use]
-- Sets th brush color to a color mixed from provided channel values
+- Sets the brush color to a color mixed from provided channel values
 
 `SetColor(a,r,g,b);`
 - ['a' the value of alpha (transparency) channel 0-255, 0 means fully transparent, 255 means opaque]

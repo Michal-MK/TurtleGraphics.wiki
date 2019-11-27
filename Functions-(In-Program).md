@@ -10,7 +10,7 @@
 
 `Rotate(angle, snap);`
 - ['angle' is an integer, units are degrees]
-- ['snap' is either "true" or "false"]
+- ['snap' is either `true` or `false`]
 - Rotates the turtle to set rotation from its origin rotation if the 'snap' parameter is true,
   otherwise works the same as `Rotate(angle);`
 

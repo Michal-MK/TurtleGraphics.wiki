@@ -61,3 +61,10 @@ All of the functions are defined in `Turtle` class, simply create an instance of
 - ['discard' values `true` or `false`, wheter or not to keep the data in memory even after restoring, allows re-restore]
 - Restores turtle position and rotation from stored data in memory.
 !- Calling this when no data exists will crash the application!
+
+> Classes
+
+`OpenSimplex`
+- can create an instance
+- call `Evaluate(double x, double y)` or higher dimension equivalent to get a noise value
+- returns a value between `-1` and `1` exclusive
